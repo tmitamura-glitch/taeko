@@ -1,0 +1,17 @@
+# データ・ログ（個人情報のためGitHub非公開）
+tasks.json
+logs/
+
+# macOS
+.DS_Store
+*.app
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+
+# ローカル起動用スクリプト
+launch.sh
